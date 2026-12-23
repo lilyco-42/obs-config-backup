@@ -1,0 +1,1 @@
+{"bf":0,"bitrate":15000,"codec":"h264","device":"/dev/dri/renderD128","keyint_sec":2,"level":42,"profile":100,"qp":18,"rate_control":"CQP","rendermode":0,"vaapi_device":"/dev/dri/by-path/pci-0000:64:00.0-render"}
