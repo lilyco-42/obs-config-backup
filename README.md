@@ -8,6 +8,21 @@
 > - `plugin_config/obs-websocket/config.json` → 替换 `<REDACTED_WS_PASSWORD>`（如启用鉴权）
 > - `global.ini` / `basic/profiles/未命名/basic.ini` → `InstallGUID`、`CookieId`
 
+## 一键安装
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/lilyco-42/obs-config-backup/main/install.sh | bash
+```
+
+或克隆后运行：
+
+```bash
+git clone https://github.com/lilyco-42/obs-config-backup.git
+cd obs-config-backup && bash install.sh
+```
+
+> 安装脚本会自动备份你原有的 `~/.config/obs-studio` 配置到 `backups/install-<时间戳>/`，并且**不会覆盖**已存在的 `global.ini`、`service.json` 和 `obs-websocket/config.json`（避免冲掉本机密钥）。
+
 ## 目录结构
 
 - `global.ini`：OBS 全局设置
